@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- saved from url=(0031)http://127.0.0.1:5500/lab9.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            height: 15rem;
+            border-radius: 1rem;
+        }
+        .container{
+            display: flex;
+            height:100vh;
+            flex-wrap: wrap;
+            gap:1rem;
+            justify-content: center;
+            align-items: center;
+            grid-template-columns: repeat(4,1fr);
+
+        }
+        .card{
+            display: flex;
+            flex-direction: column;
+            border: 2px solid black;
+            padding: 10px;
+            border-radius: 0rem;
+
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="card">
+            <img src="./Document_files/OIP.om6oJiwUR5Cz-hQa1Y56gQHaLH" alt="product">
+            <h2>Bouquet</h2>
+            <p>best gift for every occassion</p>
+            <p>₹ 799</p>
+        </div>
+        <div class="card">
+            <img src="./Document_files/814mYUinfuL._AC_SL1500_.jpg" alt="teddy bear">
+            <h2>Teddy Bear</h2>
+            <p>soft and cuddly companion</p>
+            <p>₹ 599</p>
+        </div>
+        <div class="card">
+            <img src="./Document_files/box-chocolates_732812-2214.jpg" alt="chocolates">
+            <h2>Chocolates</h2>
+            <p>delicious treats for any occasion</p>
+            <p>₹ 499</p>
+        </div>
+        <div class="card">
+            <img src="./Document_files/Snowflake-Curtain-Lights-Colorful-Christmas-96-LED-Curtain-Lights-11-5-FT-8-Modes-Waterproof-Fairy-Lights-for-Window_6f846ad7-132e-4bb3-bdb5-01b0091e6de6.624430e82ffb942b4a5.jpeg" alt="fairy lights">
+            <h2>Fairy Lights</h2>
+            <p>perfect for any occasion</p>
+            <p>₹ 599</p>
+        </div>
+    </main>
+        
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
